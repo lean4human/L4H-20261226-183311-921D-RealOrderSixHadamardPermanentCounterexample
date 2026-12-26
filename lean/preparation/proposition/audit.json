@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "If the second matrix has a zero diagonal entry, its corresponding row vanishes, giving equality with zero in both terms. Singularity alone does not make a matrix ineligible.",
+      "clause": "section-5-hadamard-order-six",
+      "conclusion": "The first Section 5 assertion asks for a strict violation of the same comparison as Equation 1.3, with the indicated real order.",
+      "definitions": "The Hadamard product uses pointwise multiplication, and the permanent sums the products over all permutations. The other factor is the full product of the second matrix diagonal.",
+      "dependencies": "Equation 1.3 specifies the comparison and Corollary 7 excludes orders through five. The fixed Drury paper gives an order-sixteen witness, outside the order-six target.",
+      "hypotheses": "Both matrices are real symmetric positive semidefinite, including singular matrices. No restriction on entry signs or on the ranks is assumed.",
+      "nonvacuity": "The identity matrix for both inputs gives equality, so the question concerns actual strict excess within a nonempty feasible class.",
+      "quantifiers": "There exist two independently chosen real matrices, each of order exactly six. Each has its own positive semidefinite hypothesis.",
+      "scope_and_credit": "The 1985 Bapat and Sunder inequality and Drury counterexample provide historical credit. The specific order-six question comes from the selected Section 5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1a09f4fb2df5fb5ea7bab204f1cd4d3b50ac72f960cfeda8156361a8b4eeb1ce",
+  "repository": "lean4human/L4H-20261226-183311-921D-RealOrderSixHadamardPermanentCounterexample",
+  "reviewer_operation": "site-review-vku2RiXV6-9B1GVrKO7eabOnLrFIM1NFmIMR99D5TgA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "There exist two independently chosen real matrices, each of order exactly six. Each has its own positive semidefinite hypothesis. Both matrices are real symmetric positive semidefinite, including singular matrices. No restriction on entry signs or on the ranks is assumed. The first Section 5 assertion asks for a strict violation of the same comparison as Equation 1.3, with the indicated real order. Equation 1.3 specifies the comparison and Corollary 7 excludes orders through five. The fixed Drury paper gives an order-sixteen witness, outside the order-six target. The 1985 Bapat and Sunder inequality and Drury counterexample provide historical credit. The specific order-six question comes from the selected Section 5.",
+  "source_digest": "b35f13b0b5945f2a378bd6980458d1bbb14eef4f2c8e08807c5e2981577b1260",
+  "target_id": "proposition"
+}
