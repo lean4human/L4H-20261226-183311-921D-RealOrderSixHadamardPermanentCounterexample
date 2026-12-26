@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-183311-921D-RealOrderSixHadamardPermanentCounterexample",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "18e907bb3c10f67c0fe8235038226dd0e7b38ac1a4744eae582fa77764164fdf",
+      "source": {
+        "revision": "dab91994a0b377eff398d9bea70b6a5929278085",
+        "path": "README.md",
+        "sha256": "b35f13b0b5945f2a378bd6980458d1bbb14eef4f2c8e08807c5e2981577b1260",
+        "authors": [
+          "Yair Lavi"
+        ],
+        "locator": "Section 5, p. 14, first Bapat–Sunder subquestion (Hadamard product)",
+        "prior_credit": "R. B. Bapat and V. S. Sunder posed the general inequality. Stephen Drury supplied a larger-order real example. Yair Lavi identifies the real order-six case."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist real positive semidefinite matrices $A,B\\in\\mathbb R^{6\\times 6}$ such that $\\operatorname{per}(A\\circ B)>\\operatorname{per}(A)\\prod_{i=1}^6B_{ii}$?",
+          "title": "Real order-six Bapat–Sunder Hadamard-product counterexample",
+          "value": "Decides the real order-six product-state inequality and the first possible failure order."
+        },
+        "zh": {
+          "statement": "是否存在实六阶半正定矩阵 $A,B$，使 $\\operatorname{per}(A\\circ B)>\\operatorname{per}(A)\\prod_{i=1}^6 B_{ii}$？",
+          "title": "实六阶 Bapat–Sunder Hadamard 乘积反例",
+          "value": "判定实六阶乘积态不等式，检验最早可能发生反例的阶数。"
+        }
+      }
+    }
+  }
 }
